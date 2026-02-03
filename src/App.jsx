@@ -6,6 +6,8 @@ function App() {
 
   return (
     <div className="w-full min-h-screen duration-300" style = {{ backgroundColor: color }}>
+    <h1 className="w-full min-h-screen text-center text-5xl text-black justify-center items-center flex">Welcome To My World</h1>
+
     <div className="fixed flex flex-wrap justify-center bottom-12 inset-x-0 px-2">
     <div className="flex flex-wrap justify-between gap-10 shadow-lg bg-white p-2 rounded-lg">
     <button className="bg-black text-white px-4 py-2 rounded-lg" onClick={() => setColor("olive")}>reset</button>
